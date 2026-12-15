@@ -1,0 +1,8 @@
+{
+  "stack": {
+    "id": "minecraft:tipped_arrow",
+    "components": { "minecraft:potion_contents": { "potion": "minecraft:slowness" } }
+  },
+  "weight": 2,
+  "price": 2
+}

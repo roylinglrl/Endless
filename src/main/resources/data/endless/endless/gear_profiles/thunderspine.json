@@ -1,0 +1,21 @@
+{
+  "family": "sword",
+  "items": [
+    "endless:thunderspine"
+  ],
+  "damage_offset": [
+    0,
+    0,
+    1
+  ],
+  "damage_spread": [
+    2.5,
+    2.5,
+    1
+  ],
+  "speed_offset": [
+    -0.08,
+    0.08,
+    0.01
+  ]
+}

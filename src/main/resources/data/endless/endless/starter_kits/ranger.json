@@ -1,0 +1,8 @@
+{
+  "name": "游侠",
+  "description": "使用斥候短弓，适合保持距离交战。",
+  "entries": [
+    {"slot": 0, "stack": {"id": "endless:scout_bow"}},
+    {"slot": 1, "stack": {"id": "minecraft:cooked_chicken", "count": 6}}
+  ]
+}

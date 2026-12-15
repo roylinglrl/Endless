@@ -1,0 +1,20 @@
+{
+  "name": "物资鉴定",
+  "icon": "minecraft:amethyst_shard",
+  "attribute": "minecraft:luck",
+  "bonus_per_rank": 0.012,
+  "costs": [
+    4,
+    6,
+    8,
+    10,
+    14,
+    18,
+    22,
+    28
+  ],
+  "requires": {
+    "endless:assayer": 1
+  },
+  "effect": "conversion"
+}

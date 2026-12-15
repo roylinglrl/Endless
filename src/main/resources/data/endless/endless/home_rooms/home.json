@@ -1,0 +1,7 @@
+{
+  "name": "林间小屋",
+  "schematic": "endless:home",
+  "starter_price": 1,
+  "price": 1,
+  "arrival": [8, 13, 11]
+}

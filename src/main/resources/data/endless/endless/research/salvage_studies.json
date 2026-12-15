@@ -1,0 +1,7 @@
+{
+  "name": "物资鉴定术",
+  "kind": "talent",
+  "target": "endless:master_salvager",
+  "price": 14,
+  "blueprint": false
+}

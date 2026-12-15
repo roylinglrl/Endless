@@ -1,0 +1,53 @@
+{
+  "chance": 0.32,
+  "gem_chance": 0.14,
+  "items": [
+    {
+      "stack": {
+        "id": "minecraft:iron_sword"
+      },
+      "weight": 3
+    },
+    {
+      "stack": {
+        "id": "minecraft:iron_chestplate"
+      },
+      "weight": 2
+    },
+    {
+      "stack": {
+        "id": "endless:warhammer"
+      },
+      "weight": 2
+    },
+    {
+      "stack": {
+        "id": "endless:greatsword"
+      },
+      "weight": 2
+    },
+    {
+      "stack": {
+        "id": "endless:returning_blade"
+      },
+      "weight": 2
+    },
+    {
+      "stack": {
+        "id": "endless:runic_staff"
+      },
+      "weight": 2
+    },
+    {
+      "stack": {
+        "id": "minecraft:shield"
+      }
+    },
+    {
+      "stack": {
+        "id": "endless:hand_cannon"
+      },
+      "min_stage": 2
+    }
+  ]
+}

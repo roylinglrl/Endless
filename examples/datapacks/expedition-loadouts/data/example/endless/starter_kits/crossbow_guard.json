@@ -1,0 +1,8 @@
+{
+  "name": "弩手",
+  "description": "携带一把弩与六份烤马铃薯。",
+  "entries": [
+    { "slot": 0, "stack": { "id": "minecraft:crossbow" } },
+    { "slot": 1, "stack": { "id": "minecraft:baked_potato", "count": 6 } }
+  ]
+}

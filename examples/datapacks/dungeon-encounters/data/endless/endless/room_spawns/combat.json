@@ -1,0 +1,6 @@
+{
+  "entries": [
+    { "entity": "minecraft:zombie", "count": 3 },
+    { "entity": "minecraft:skeleton", "count": 2 }
+  ]
+}

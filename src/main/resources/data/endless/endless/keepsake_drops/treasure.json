@@ -1,0 +1,7 @@
+{
+  "chest_chance": { "success": 1, "total": 3 },
+  "blueprint_chance": { "success": 1, "total": 2 },
+  "keepsake_id": "endless:wayfarer_crystal",
+  "name": "旅人水晶",
+  "item": "endless:wayfarer_crystal"
+}

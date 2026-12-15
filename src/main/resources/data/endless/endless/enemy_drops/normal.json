@@ -1,0 +1,14 @@
+{
+  "chance": 0.11,
+  "gem_chance": 0.04,
+  "items": [
+    { "stack": { "id": "endless:trail_sword" }, "weight": 4 },
+    { "stack": { "id": "endless:scout_bow" }, "weight": 3 },
+    { "stack": { "id": "minecraft:leather_boots" }, "weight": 2 },
+    { "stack": { "id": "endless:dagger" }, "weight": 3 },
+    { "stack": { "id": "endless:forester_axe" }, "weight": 3 },
+    { "stack": { "id": "endless:spear" }, "weight": 2 },
+    { "stack": { "id": "minecraft:crossbow" }, "weight": 2 },
+    { "stack": { "id": "endless:greatsword" }, "min_stage": 2 }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.uidisplay.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "ItemSlotFrameMixin",
+    "ItemTooltipMixin",
+    "SmoothFontMixin",
+    "TextShadowMixin",
+    "FontDensityMixin"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}

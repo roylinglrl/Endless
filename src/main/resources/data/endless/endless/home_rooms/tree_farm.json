@@ -1,0 +1,10 @@
+{
+  "name": "树场",
+  "schematic": "endless:tree_farm",
+  "price": 1,
+  "arrival": [
+    7,
+    12,
+    1
+  ]
+}

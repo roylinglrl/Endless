@@ -1,0 +1,21 @@
+{
+  "family": "sword",
+  "items": [
+    "endless:storm_pike"
+  ],
+  "damage_offset": [
+    0,
+    0,
+    1
+  ],
+  "damage_spread": [
+    3,
+    3,
+    1
+  ],
+  "speed_offset": [
+    -0.08,
+    0.08,
+    0.01
+  ]
+}

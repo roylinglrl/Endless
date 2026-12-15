@@ -1,0 +1,8 @@
+{
+  "kind": "vines",
+  "name": "蔓生触",
+  "cost": 2,
+  "cooldown": 80,
+  "range": 18,
+  "power": 1
+}

@@ -1,0 +1,25 @@
+{
+  "name": "符文学者",
+  "description": "奥术法杖、雷击卷轴与面包。",
+  "entries": [
+    {
+      "slot": 0,
+      "stack": {
+        "id": "endless:arcane_staff"
+      }
+    },
+    {
+      "slot": 1,
+      "stack": {
+        "id": "endless:scroll_lightning"
+      }
+    },
+    {
+      "slot": 2,
+      "stack": {
+        "id": "minecraft:bread",
+        "count": 5
+      }
+    }
+  ]
+}

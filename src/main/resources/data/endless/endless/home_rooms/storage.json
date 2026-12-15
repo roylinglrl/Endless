@@ -1,0 +1,10 @@
+{
+  "name": "储物间",
+  "schematic": "endless:storage",
+  "price": 1,
+  "arrival": [
+    7,
+    12,
+    1
+  ]
+}

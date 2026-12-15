@@ -1,0 +1,10 @@
+{
+  "name": "牧场",
+  "schematic": "endless:pasture",
+  "price": 1,
+  "arrival": [
+    7,
+    12,
+    4
+  ]
+}

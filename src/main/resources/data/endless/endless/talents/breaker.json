@@ -1,0 +1,19 @@
+{
+  "name": "破阵",
+  "icon": "minecraft:iron_axe",
+  "attribute": "minecraft:attack_knockback",
+  "bonus_per_rank": 0.025,
+  "costs": [
+    4,
+    6,
+    8,
+    10,
+    14,
+    18,
+    22,
+    28
+  ],
+  "requires": {
+    "endless:edge": 1
+  }
+}

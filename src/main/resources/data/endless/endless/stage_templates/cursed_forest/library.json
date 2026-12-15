@@ -1,0 +1,27 @@
+{
+  "pools": {
+    "trees/meadow": [{"file":"trees/meadow_1","weight":1,"anchor":[5,0,4]}, {"file":"trees/meadow_2","weight":1,"anchor":[4,0,6]}, {"file":"trees/meadow_3","weight":1,"anchor":[6,0,5]}, {"file":"trees/meadow_4","weight":1,"anchor":[2,0,6]}],
+    "props/meadow": [{"file":"props/meadow_1","weight":1,"anchor":[2,0,2]}, {"file":"props/meadow_2","weight":1,"anchor":[0,0,0]}, {"file":"props/meadow_3","weight":3,"anchor":[1,0,0]}, {"file":"props/meadow_4","weight":3,"anchor":[1,0,0]}],
+    "trees/birch": [{"file":"trees/birch_1","weight":1,"anchor":[8,0,7]}, {"file":"trees/birch_2","weight":1,"anchor":[6,0,4]}, {"file":"trees/birch_3","weight":1,"anchor":[7,0,7]}, {"file":"trees/birch_4","weight":1,"anchor":[4,0,4]}],
+    "props/birch": [{"file":"props/birch_1","weight":1,"anchor":[2,0,2]}, {"file":"props/birch_2","weight":1,"anchor":[0,0,0]}, {"file":"props/birch_3","weight":3,"anchor":[1,0,0]}, {"file":"props/birch_4","weight":3,"anchor":[1,0,0]}],
+    "trees/pine": [{"file":"trees/pine_1","weight":1,"anchor":[7,0,6]}, {"file":"trees/pine_2","weight":1,"anchor":[4,0,6]}, {"file":"trees/pine_3","weight":1,"anchor":[9,0,5]}, {"file":"trees/pine_4","weight":1,"anchor":[5,0,4]}],
+    "props/pine": [{"file":"props/pine_1","weight":1,"anchor":[2,0,2]}, {"file":"props/pine_2","weight":1,"anchor":[0,0,0]}, {"file":"props/pine_3","weight":3,"anchor":[1,0,0]}, {"file":"props/pine_4","weight":3,"anchor":[1,0,0]}],
+    "trees/mushroom": [{"file":"trees/mushroom_1","weight":1,"anchor":[7,0,6]}, {"file":"trees/mushroom_2","weight":1,"anchor":[4,0,6]}, {"file":"trees/mushroom_3","weight":1,"anchor":[9,0,5]}, {"file":"trees/mushroom_4","weight":1,"anchor":[5,0,4]}],
+    "props/mushroom": [{"file":"props/mushroom_1","weight":1,"anchor":[2,0,2]}, {"file":"props/mushroom_2","weight":1,"anchor":[0,0,0]}, {"file":"props/mushroom_3","weight":3,"anchor":[1,0,0]}, {"file":"props/mushroom_4","weight":3,"anchor":[1,0,0]}],
+    "trees/marsh": [{"file":"trees/marsh_1","weight":1,"anchor":[8,0,7]}, {"file":"trees/marsh_2","weight":1,"anchor":[6,0,4]}, {"file":"trees/marsh_3","weight":1,"anchor":[7,0,7]}, {"file":"trees/marsh_4","weight":1,"anchor":[4,0,4]}],
+    "props/marsh": [{"file":"props/marsh_1","weight":1,"anchor":[2,0,2]}, {"file":"props/marsh_2","weight":1,"anchor":[0,0,0]}, {"file":"props/marsh_3","weight":3,"anchor":[1,0,0]}, {"file":"props/marsh_4","weight":3,"anchor":[1,0,0]}],
+    "trees/ridge": [{"file":"trees/ridge_1","weight":1,"anchor":[5,0,4]}, {"file":"trees/ridge_2","weight":1,"anchor":[4,0,6]}, {"file":"trees/ridge_3","weight":1,"anchor":[6,0,5]}, {"file":"trees/ridge_4","weight":1,"anchor":[2,0,6]}],
+    "props/ridge": [{"file":"props/ridge_1","weight":1,"anchor":[2,0,2]}, {"file":"props/ridge_2","weight":1,"anchor":[0,0,0]}, {"file":"props/ridge_3","weight":3,"anchor":[1,0,0]}, {"file":"props/ridge_4","weight":3,"anchor":[1,0,0]}],
+    "cursed_gate": [{"file":"cursed_gate","weight":1,"anchor":[12,0,1]}],
+    "cursed_graves": [{"file":"cursed_graves_1","weight":2,"anchor":[1,0,0]}, {"file":"cursed_graves_2","weight":2,"anchor":[1,0,0]}, {"file":"cursed_graves_3","weight":2,"anchor":[1,0,0]}, {"file":"cursed_graves_4","weight":2,"anchor":[1,0,0]}, {"file":"cursed_graves_5","weight":3,"anchor":[1,0,0]}],
+    "cursed_altar": [{"file":"cursed_altar","weight":1,"anchor":[5,0,0]}],
+    "cursed_brazier": [{"file":"cursed_brazier","weight":1,"anchor":[0,0,0]}],
+    "cabin": [{"file":"cabin","weight":1,"anchor":[5,0,6]}],
+    "storehouse": [{"file":"storehouse","weight":1,"anchor":[4,0,4]}],
+    "ruin": [{"file":"ruin","weight":1,"anchor":[5,0,6]}],
+    "trader": [{"file":"trader","weight":1,"anchor":[4,0,3]}],
+    "rest": [{"file":"rest","weight":1,"anchor":[4,0,3]}],
+    "spring": [{"file":"spring","weight":1,"anchor":[2,0,2]}],
+    "treasure": [{"file":"treasure","weight":1,"anchor":[2,0,2]}]
+  }
+}

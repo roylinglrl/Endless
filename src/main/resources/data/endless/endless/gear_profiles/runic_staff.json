@@ -1,0 +1,16 @@
+{
+  "family": "bow",
+  "items": [
+    "endless:runic_staff", "endless:arcane_staff"
+  ],
+  "damage_offset": [
+    -1,
+    1,
+    0.1
+  ],
+  "damage_spread": [
+    0.4,
+    1.8,
+    0.1
+  ]
+}

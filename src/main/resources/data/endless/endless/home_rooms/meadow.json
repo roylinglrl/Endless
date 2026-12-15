@@ -1,0 +1,10 @@
+{
+  "name": "草地",
+  "schematic": "endless:meadow",
+  "price": 1,
+  "arrival": [
+    7,
+    12,
+    1
+  ]
+}

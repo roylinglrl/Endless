@@ -1,0 +1,16 @@
+{
+  "family": "bow",
+  "items": [
+    "endless:returning_blade"
+  ],
+  "damage_offset": [
+    -2,
+    0,
+    0.1
+  ],
+  "damage_spread": [
+    0.8,
+    2.4,
+    0.1
+  ]
+}

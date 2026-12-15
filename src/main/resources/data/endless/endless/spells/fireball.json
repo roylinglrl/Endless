@@ -1,0 +1,8 @@
+{
+  "kind": "fireball",
+  "name": "火球术",
+  "cost": 1,
+  "cooldown": 50,
+  "range": 24,
+  "power": 5
+}

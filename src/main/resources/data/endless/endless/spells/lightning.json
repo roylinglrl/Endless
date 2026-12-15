@@ -1,0 +1,8 @@
+{
+  "kind": "lightning",
+  "name": "雷击术",
+  "cost": 2,
+  "cooldown": 27,
+  "range": 20,
+  "power": 1.4
+}

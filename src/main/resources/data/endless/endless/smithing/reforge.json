@@ -1,0 +1,6 @@
+{
+  "name": "重铸",
+  "action": "reforge",
+  "material": "minecraft:amethyst_shard",
+  "count": 2
+}

@@ -1,0 +1,19 @@
+{
+  "name": "开刃",
+  "icon": "minecraft:iron_sword",
+  "attribute": "minecraft:attack_damage",
+  "bonus_per_rank": 0.065,
+  "costs": [
+    4,
+    6,
+    8,
+    10,
+    14,
+    18,
+    22,
+    28
+  ],
+  "requires": {
+    "endless:bladecraft": 1
+  }
+}

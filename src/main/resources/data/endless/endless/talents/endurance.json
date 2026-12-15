@@ -1,0 +1,19 @@
+{
+  "name": "耐力",
+  "icon": "minecraft:golden_carrot",
+  "attribute": "minecraft:max_health",
+  "bonus_per_rank": 0.2,
+  "costs": [
+    4,
+    6,
+    8,
+    10,
+    14,
+    18,
+    22,
+    28
+  ],
+  "requires": {
+    "endless:vitality": 1
+  }
+}

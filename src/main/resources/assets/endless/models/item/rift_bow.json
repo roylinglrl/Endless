@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:item/bow",
+  "textures": { "layer0": "endless:item/rift_bow" },
+  "display": {
+    "firstperson_righthand": { "rotation": [0, -90, 25], "translation": [-1.5, 3, -1.25], "scale": [0.68, 0.68, 0.68] },
+    "firstperson_lefthand": { "rotation": [0, 90, -25], "translation": [-1.5, 3, -1.25], "scale": [0.68, 0.68, 0.68] }
+  }
+}

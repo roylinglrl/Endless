@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:block",
+  "pools": [{
+    "rolls": 1,
+    "entries": [{ "type": "minecraft:item", "name": "endless:gem_bench" }],
+    "conditions": [{ "condition": "minecraft:survives_explosion" }]
+  }]
+}

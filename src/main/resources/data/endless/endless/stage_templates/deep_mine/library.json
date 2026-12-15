@@ -1,0 +1,33 @@
+{
+  "pools": {
+    "headframe": [{"file":"headframe","weight":1,"anchor":[10,0,5]}],
+    "portal": [{"file":"portal","weight":1,"anchor":[3,0,0]}],
+    "siding": [{"file":"siding","weight":1,"anchor":[6,0,2]}],
+    "gallery": [{"file":"gallery","weight":1,"anchor":[36,0,2]}],
+    "end_gallery": [{"file":"end_gallery","weight":1,"anchor":[34,0,2]}],
+    "upper_drift": [{"file":"upper_drift","weight":1,"anchor":[2,0,37]}],
+    "sites/cabin": [{"file":"sites/cabin","weight":1,"anchor":[3,0,3]}],
+    "sites/rest": [{"file":"sites/rest","weight":1,"anchor":[3,0,3]}],
+    "sites/storehouse": [{"file":"sites/storehouse","weight":1,"anchor":[3,0,3]}],
+    "sites/trader": [{"file":"sites/trader","weight":1,"anchor":[3,0,3]}],
+    "sites/camp": [{"file":"sites/camp","weight":1,"anchor":[1,0,0]}],
+    "sites/treasure": [{"file":"sites/treasure","weight":1,"anchor":[1,0,0]}],
+    "sites/spring": [{"file":"sites/spring","weight":1,"anchor":[2,0,2]}],
+    "shoring": [{"file":"shoring","weight":1,"anchor":[4,0,0]}],
+    "rail/junction": [{"file":"rail/junction","weight":1,"anchor":[3,0,2]}],
+    "rail/tunnel": [{"file":"rail/tunnel","weight":3,"anchor":[3,0,4]}, {"file":"rail/tunnel_web","weight":1,"anchor":[3,0,6]}],
+    "rail/bridge": [{"file":"rail/bridge","weight":1,"anchor":[2,0,5]}],
+    "rail/straight": [{"file":"rail/straight","weight":1,"anchor":[1,0,3]}],
+    "rail/ramp": [{"file":"rail/ramp","weight":1,"anchor":[1,0,1]}],
+    "rail/bend": [{"file":"rail/bend","weight":1,"anchor":[1,0,3]}],
+    "rail/joint": [{"file":"rail/joint","weight":1,"anchor":[0,0,0]}],
+    "walk/deck": [{"file":"walk/deck","weight":1,"anchor":[0,0,0]}],
+    "walk/edge": [{"file":"walk/edge","weight":1,"anchor":[0,0,0]}],
+    "walk/lamp": [{"file":"walk/lamp","weight":1,"anchor":[0,0,0]}],
+    "walk/anchor": [{"file":"walk/anchor","weight":1,"anchor":[0,0,0]}],
+    "walk/lower": [{"file":"walk/lower","weight":1,"anchor":[0,0,0]}],
+    "walk/grate": [{"file":"walk/grate","weight":1,"anchor":[0,0,0]}],
+    "walk/beam": [{"file":"walk/beam","weight":1,"anchor":[0,0,0]}],
+    "walk/step": [{"file":"walk/step","weight":1,"anchor":[0,0,0]}]
+  }
+}

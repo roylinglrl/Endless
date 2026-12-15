@@ -1,0 +1,5 @@
+{
+  "health_display.configuration.target": "Target health bar",
+  "health_display.configuration.maxDistance": "Maximum target distance",
+  "health_display.configuration.maxDistance.tooltip": "Maximum distance in blocks to display the health of the target under the crosshair."
+}

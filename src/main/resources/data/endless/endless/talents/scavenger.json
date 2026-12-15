@@ -1,0 +1,20 @@
+{
+  "name": "拾荒",
+  "icon": "minecraft:bundle",
+  "attribute": "minecraft:luck",
+  "bonus_per_rank": 0.008,
+  "costs": [
+    4,
+    6,
+    8,
+    10,
+    14,
+    18,
+    22,
+    28
+  ],
+  "requires": {
+    "endless:prospector": 1
+  },
+  "effect": "loot"
+}

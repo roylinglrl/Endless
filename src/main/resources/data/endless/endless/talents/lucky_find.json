@@ -1,0 +1,20 @@
+{
+  "name": "寻宝",
+  "icon": "minecraft:gold_nugget",
+  "attribute": "minecraft:luck",
+  "bonus_per_rank": 0.006,
+  "costs": [
+    4,
+    6,
+    8,
+    10,
+    14,
+    18,
+    22,
+    28
+  ],
+  "requires": {
+    "endless:scavenger": 1
+  },
+  "effect": "loot"
+}

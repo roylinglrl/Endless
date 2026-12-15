@@ -1,0 +1,142 @@
+{
+  "items": [
+    {
+      "stack": {
+        "id": "minecraft:mace"
+      },
+      "weight": 2,
+      "slot": "mainhand",
+      "min_depth": 2
+    },
+    {
+      "stack": {
+        "id": "minecraft:splash_potion",
+        "components": {
+          "minecraft:potion_contents": {
+            "potion": "minecraft:swiftness"
+          }
+        }
+      },
+      "weight": 2
+    },
+    {
+      "stack": {
+        "id": "minecraft:potion",
+        "components": {
+          "minecraft:potion_contents": {
+            "potion": "minecraft:regeneration"
+          }
+        }
+      },
+      "weight": 2
+    },
+    {
+      "stack": {
+        "id": "endless:dagger"
+      },
+      "weight": 4,
+      "slot": "mainhand"
+    },
+    {
+      "stack": {
+        "id": "endless:greatsword"
+      },
+      "weight": 4,
+      "slot": "mainhand"
+    },
+    {
+      "stack": {
+        "id": "endless:warhammer"
+      },
+      "weight": 4,
+      "slot": "mainhand"
+    },
+    {
+      "stack": {
+        "id": "endless:spear"
+      },
+      "weight": 4,
+      "slot": "mainhand"
+    },
+    {
+      "stack": {
+        "id": "endless:hand_cannon"
+      },
+      "weight": 4,
+      "slot": "mainhand"
+    },
+    {
+      "stack": {
+        "id": "endless:runic_staff"
+      },
+      "weight": 2,
+      "slot": "mainhand"
+    },
+    {
+      "stack": { "id": "endless:arcane_staff" },
+      "weight": 2,
+      "slot": "mainhand"
+    },
+    {
+      "stack": {
+        "id": "endless:returning_blade"
+      },
+      "weight": 4,
+      "slot": "mainhand"
+    },
+    {
+      "stack": {
+        "id": "endless:scroll_lightning"
+      },
+      "weight": 2
+    },
+    { "stack": { "id": "endless:scroll_spark" }, "weight": 1 },
+    { "stack": { "id": "endless:scroll_fireball" }, "weight": 1 },
+    { "stack": { "id": "endless:scroll_radiance" }, "weight": 1 },
+    { "stack": { "id": "endless:scroll_vines" }, "weight": 1 },
+    { "stack": { "id": "endless:scroll_stone" }, "weight": 1 },
+    { "stack": { "id": "endless:scroll_dash" }, "weight": 1 },
+    {
+      "stack": {
+        "id": "endless:tempering_rune"
+      },
+      "weight": 2
+    },
+    {
+      "stack": {
+        "id": "minecraft:spectral_arrow"
+      },
+      "weight": 3
+    },
+    {
+      "stack": {
+        "id": "minecraft:iron_ingot",
+        "count": 2
+      },
+      "weight": 2
+    },
+    {
+      "stack": {
+        "id": "minecraft:amethyst_shard",
+        "count": 2
+      },
+      "weight": 2
+    },
+    {
+      "stack": {
+        "id": "minecraft:copper_ingot",
+        "count": 3
+      },
+      "weight": 2
+    },
+    {
+      "stack": {
+        "id": "minecraft:diamond_chestplate",
+        "count": 1
+      },
+      "weight": 2,
+      "slot": "chest",
+      "min_depth": 3
+    }
+  ]
+}

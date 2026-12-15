@@ -1,0 +1,19 @@
+{
+  "name": "重装",
+  "icon": "minecraft:iron_ingot",
+  "attribute": "minecraft:armor",
+  "bonus_per_rank": 0.14,
+  "costs": [
+    4,
+    6,
+    8,
+    10,
+    14,
+    18,
+    22,
+    28
+  ],
+  "requires": {
+    "endless:guard": 1
+  }
+}

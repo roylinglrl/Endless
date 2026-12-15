@@ -1,0 +1,22 @@
+{
+  "paces": {
+    "quick": {
+      "stages": 4
+    },
+    "normal": {
+      "stages": 8
+    },
+    "long": {
+      "stages": 12
+    },
+    "marathon": {
+      "stages": 24
+    }
+  },
+  "gold": {
+    "boss": {
+      "base": 12,
+      "bonus": 4
+    }
+  }
+}

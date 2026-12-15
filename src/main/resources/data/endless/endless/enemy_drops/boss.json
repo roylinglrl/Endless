@@ -1,0 +1,42 @@
+{
+  "chance": 0.75,
+  "gem_chance": 0.55,
+  "items": [
+    {
+      "stack": {
+        "id": "minecraft:iron_axe"
+      },
+      "weight": 3
+    },
+    {
+      "stack": {
+        "id": "endless:runic_staff"
+      },
+      "weight": 3
+    },
+    {
+      "stack": {
+        "id": "endless:hand_cannon"
+      },
+      "weight": 3
+    },
+    {
+      "stack": {
+        "id": "endless:warhammer"
+      },
+      "weight": 3
+    },
+    {
+      "stack": {
+        "id": "minecraft:diamond_sword"
+      },
+      "min_stage": 2
+    },
+    {
+      "stack": {
+        "id": "minecraft:diamond_chestplate"
+      },
+      "min_stage": 3
+    }
+  ]
+}

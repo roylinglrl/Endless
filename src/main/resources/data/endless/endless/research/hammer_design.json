@@ -1,0 +1,8 @@
+{
+  "name": "战锤图纸",
+  "kind": "item",
+  "target": "endless:warhammer",
+  "price": 16,
+  "blueprint": true,
+  "blueprint_item": "endless:hammer_design_blueprint"
+}

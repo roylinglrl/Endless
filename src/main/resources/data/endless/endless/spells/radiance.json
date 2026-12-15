@@ -1,0 +1,8 @@
+{
+  "kind": "radiance",
+  "name": "流光闪",
+  "cost": 1,
+  "cooldown": 24,
+  "range": 24,
+  "power": 7
+}

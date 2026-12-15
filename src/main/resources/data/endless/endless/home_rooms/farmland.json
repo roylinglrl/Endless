@@ -1,0 +1,10 @@
+{
+  "name": "农田",
+  "schematic": "endless:farmland",
+  "price": 1,
+  "arrival": [
+    7,
+    12,
+    1
+  ]
+}

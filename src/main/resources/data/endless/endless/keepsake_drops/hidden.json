@@ -1,0 +1,7 @@
+{
+  "chest_chance": { "success": 1, "total": 1 },
+  "blueprint_chance": { "success": 1, "total": 2 },
+  "keepsake_id": "endless:echo_seal",
+  "name": "回声印玺",
+  "item": "endless:echo_seal"
+}

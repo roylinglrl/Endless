@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "endless:block/arcane_bench_top",
+    "side": "endless:block/arcane_bench_side",
+    "bottom": "endless:block/arcane_bench_bottom"
+  }
+}

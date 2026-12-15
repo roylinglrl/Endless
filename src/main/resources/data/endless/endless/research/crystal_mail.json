@@ -1,0 +1,8 @@
+{
+  "name": "钻石胸甲工艺",
+  "kind": "item",
+  "target": "minecraft:diamond_chestplate",
+  "price": 14,
+  "blueprint": true,
+  "blueprint_item": "endless:crystal_mail_blueprint"
+}

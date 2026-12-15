@@ -1,0 +1,10 @@
+{
+  "name": "附魔室",
+  "schematic": "endless:enchanting",
+  "price": 1,
+  "arrival": [
+    7,
+    12,
+    1
+  ]
+}

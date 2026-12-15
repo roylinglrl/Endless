@@ -1,0 +1,72 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:bread",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:baked_potato",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:cooked_beef",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:golden_carrot",
+          "weight": 1
+        }
+      ],
+      "modifier": {
+        "type": "minecraft:set_count",
+        "count": {
+          "type": "minecraft:uniform",
+          "min": 1,
+          "max": 3
+        }
+      }
+    },
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 0,
+        "max": 2
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:spectral_arrow",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:potion",
+          "weight": 3,
+          "modifier": {
+            "type": "minecraft:set_potion",
+            "id": "minecraft:healing"
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "endless:scroll_lightning",
+          "weight": 1
+        },
+        { "type": "minecraft:item", "name": "endless:scroll_spark", "weight": 1 },
+        { "type": "minecraft:item", "name": "endless:scroll_fireball", "weight": 1 },
+        { "type": "minecraft:item", "name": "endless:scroll_radiance", "weight": 1 },
+        { "type": "minecraft:item", "name": "endless:scroll_vines", "weight": 1 },
+        { "type": "minecraft:item", "name": "endless:scroll_stone", "weight": 1 },
+        { "type": "minecraft:item", "name": "endless:scroll_dash", "weight": 1 }
+      ]
+    }
+  ]
+}

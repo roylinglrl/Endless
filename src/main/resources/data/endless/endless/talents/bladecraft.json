@@ -1,0 +1,8 @@
+{
+  "name": "磨刃",
+  "icon": "minecraft:iron_sword",
+  "attribute": "minecraft:attack_damage",
+  "bonus_per_rank": 0.25,
+  "costs": [6, 10],
+  "requires": { "endless:vitality": 1 }
+}

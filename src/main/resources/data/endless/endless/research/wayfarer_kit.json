@@ -1,0 +1,7 @@
+{
+  "name": "符文学者套装",
+  "kind": "kit",
+  "target": "endless:scholar",
+  "price": 8,
+  "blueprint": false
+}

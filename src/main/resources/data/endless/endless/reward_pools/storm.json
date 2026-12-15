@@ -1,0 +1,75 @@
+{
+  "items": [
+    {
+      "stack": {
+        "id": "endless:rift_bow"
+      },
+      "weight": 4,
+      "slot": "mainhand"
+    },
+    {
+      "stack": {
+        "id": "endless:thunderspine"
+      },
+      "weight": 4,
+      "slot": "mainhand"
+    },
+    {
+      "stack": {
+        "id": "endless:storm_pike"
+      },
+      "weight": 4,
+      "slot": "mainhand"
+    },
+    {
+      "stack": {
+        "id": "endless:storm_wand"
+      },
+      "weight": 4,
+      "slot": "mainhand"
+    },
+    {
+      "stack": {
+        "id": "endless:arc_blade",
+        "count": 3
+      },
+      "weight": 4
+    },
+    {
+      "stack": {
+        "id": "endless:thunder_hammer"
+      },
+      "weight": 1,
+      "slot": "mainhand",
+      "min_depth": 2,
+      "unique": true
+    },
+    {
+      "stack": {
+        "id": "endless:spark_heart"
+      },
+      "weight": 1,
+      "slot": "offhand",
+      "min_depth": 2,
+      "unique": true
+    },
+    {
+      "stack": {
+        "id": "endless:current_shield"
+      },
+      "weight": 1,
+      "slot": "offhand",
+      "min_depth": 2,
+      "unique": true
+    },
+    {
+      "stack": {
+        "id": "endless:phase_converter"
+      },
+      "weight": 1,
+      "slot": "offhand",
+      "min_depth": 2,
+      "unique": true
+    }
+  ]
+}

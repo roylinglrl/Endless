@@ -1,0 +1,8 @@
+{
+  "kind": "stone",
+  "name": "石肤",
+  "cost": 2,
+  "cooldown": 320,
+  "range": 1,
+  "power": 0
+}

@@ -1,0 +1,9 @@
+{
+  "name": "先锋",
+  "description": "行旅短剑与盾牌，适合近身格挡。",
+  "entries": [
+    {"slot": 0, "stack": {"id": "endless:trail_sword"}},
+    {"slot": 1, "stack": {"id": "minecraft:bread", "count": 8}},
+    {"slot": 40, "stack": {"id": "minecraft:shield"}}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "kind": "spark",
+  "name": "奥术飞弹",
+  "cost": 1,
+  "cooldown": 0,
+  "range": 24,
+  "power": 5
+}

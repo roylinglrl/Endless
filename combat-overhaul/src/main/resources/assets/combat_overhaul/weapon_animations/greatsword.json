@@ -1,0 +1,24 @@
+{
+  "edge_anchor": [0.071, 0.43, 0.153],
+  "attacks": [
+    [
+      {"time": 0, "position": [0.21, 0.025, -0.91], "rotation": [-14, 19, 23], "curve": "flow"},
+      {"time": 0.138, "position": [0.36, 0.15, -0.83], "rotation": [-5, 45, -28], "curve": "flow"},
+      {"time": 0.192, "position": [0.38, 0.18, -0.83], "rotation": [-6, 53, -33], "curve": "flow"},
+      {"time": 0.27, "position": [0.006, 0.015, -1.32], "rotation": [-44, 22, 44], "curve": "flow"},
+      {"time": 0.363, "position": [-0.065, -0.01, -1.42], "rotation": [-52, 12, 60], "curve": "flow"},
+      {"time": 0.535, "position": [-0.36, -0.1, -1.2], "rotation": [-42, -31, 86], "curve": "flow"},
+      {"time": 0.642, "position": [-0.36, -0.1, -1.2], "rotation": [-42, -31, 86], "curve": "flow"},
+      {"time": 1, "position": [0.21, 0.025, -0.91], "rotation": [-14, 19, 23], "curve": "flow"}
+    ],
+    [
+      {"time": 0, "position": [0.21, 0.025, -0.91], "rotation": [-14, 19, 23], "curve": "flow"},
+      {"time": 0.141, "position": [-0.33, -0.13, -0.88], "rotation": [-24, -48, 32], "curve": "flow"},
+      {"time": 0.2, "position": [-0.34, -0.13, -0.88], "rotation": [-25, -51, 34], "curve": "flow"},
+      {"time": 0.27, "position": [0, 0, -1.35], "rotation": [-54, -31, -36], "curve": "flow"},
+      {"time": 0.378, "position": [0.08, 0.04, -1.43], "rotation": [-54, -25, -50], "curve": "flow"},
+      {"time": 0.54, "position": [0.29, 0.21, -1.16], "rotation": [-37, 14, -63], "curve": "flow"},
+      {"time": 1, "position": [0.21, 0.025, -0.91], "rotation": [-14, 19, 23], "curve": "flow"}
+    ]
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "cap": 720,
+  "tier_values": [
+    2,
+    4,
+    7,
+    11,
+    16,
+    22,
+    28,
+    35,
+    42,
+    50
+  ],
+  "quality_multipliers": {
+    "common": 1,
+    "fine": 2,
+    "rare": 4,
+    "epic": 8,
+    "unique": 20
+  },
+  "supplies_per_emerald": 8,
+  "relic_value": 8
+}

@@ -1,0 +1,21 @@
+{
+  "family": "axe",
+  "items": [
+    "endless:thunder_hammer"
+  ],
+  "damage_offset": [
+    1,
+    1,
+    1
+  ],
+  "damage_spread": [
+    4,
+    4,
+    1
+  ],
+  "speed_offset": [
+    -0.08,
+    0.08,
+    0.01
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "family": "bow",
+  "items": [
+    "endless:storm_wand"
+  ],
+  "damage_offset": [
+    1,
+    1,
+    1
+  ],
+  "damage_spread": [
+    3,
+    3,
+    1
+  ]
+}

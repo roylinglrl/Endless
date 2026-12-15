@@ -1,0 +1,19 @@
+{
+  "name": "寻路",
+  "icon": "minecraft:rabbit_foot",
+  "attribute": "minecraft:safe_fall_distance",
+  "bonus_per_rank": 0.12,
+  "costs": [
+    4,
+    6,
+    8,
+    10,
+    14,
+    18,
+    22,
+    28
+  ],
+  "requires": {
+    "endless:footwork": 1
+  }
+}

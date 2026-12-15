@@ -1,0 +1,7 @@
+{
+  "name": "藏品征集委托",
+  "kind": "quest",
+  "target": "endless:collector",
+  "price": 6,
+  "blueprint": false
+}

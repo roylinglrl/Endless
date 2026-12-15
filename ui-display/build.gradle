@@ -1,0 +1,26 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev'
+}
+
+group = 'dev.uidisplay'
+version = '0.1.0'
+base.archivesName = 'ui-display'
+java.toolchain.languageVersion = JavaLanguageVersion.of(25)
+
+neoForge {
+    version = project.neo_version
+    mods {
+        ui_display { sourceSet(sourceSets.main) }
+    }
+    runs {
+        uiClient {
+            client()
+            gameDirectory = file("run/${project.minecraft_version}/client")
+        }
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}

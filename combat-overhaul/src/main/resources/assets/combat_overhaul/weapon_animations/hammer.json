@@ -1,0 +1,15 @@
+{
+  "edge_anchor": [0.071, 0.414, 0.157],
+  "attacks": [
+    [
+      {"time": 0, "position": [0.19, -0.045, -0.93], "rotation": [-13, 15, 20], "curve": "flow"},
+      {"time": 0.132, "position": [0.08, 0.27, -0.84], "rotation": [8, 27, -16], "curve": "flow"},
+      {"time": 0.201, "position": [0.06, 0.31, -0.85], "rotation": [15, 26, -19], "curve": "flow"},
+      {"time": 0.27, "position": [0, 0.018, -1.27], "rotation": [-52, 19, 10], "curve": "flow"},
+      {"time": 0.366, "position": [-0.015, -0.03, -1.39], "rotation": [-76, 17, 15], "curve": "flow"},
+      {"time": 0.518, "position": [-0.065, -0.23, -1.27], "rotation": [-103, 15, 24], "curve": "flow"},
+      {"time": 0.642, "position": [-0.065, -0.23, -1.27], "rotation": [-103, 15, 24], "curve": "flow"},
+      {"time": 1, "position": [0.19, -0.045, -0.93], "rotation": [-13, 15, 20], "curve": "flow"}
+    ]
+  ]
+}

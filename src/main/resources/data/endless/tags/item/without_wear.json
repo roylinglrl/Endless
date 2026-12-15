@@ -1,0 +1,8 @@
+{
+  "values": [
+    "#c:tools/melee_weapon", "#c:tools/ranged_weapon", "#c:tools/shield",
+    "#minecraft:swords", "#minecraft:axes", "#minecraft:spears", "#minecraft:enchantable/armor",
+    "minecraft:mace", "minecraft:wolf_armor",
+    "endless:thunderspine", "endless:storm_pike", "endless:thunder_hammer", "endless:storm_wand", "endless:hand_cannon", "endless:runic_staff", "endless:arcane_staff", "endless:returning_blade"
+  ]
+}

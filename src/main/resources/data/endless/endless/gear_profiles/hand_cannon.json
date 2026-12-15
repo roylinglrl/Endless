@@ -1,0 +1,16 @@
+{
+  "family": "bow",
+  "items": [
+    "endless:hand_cannon"
+  ],
+  "damage_offset": [
+    5,
+    8,
+    0.1
+  ],
+  "damage_spread": [
+    2,
+    4,
+    0.1
+  ]
+}

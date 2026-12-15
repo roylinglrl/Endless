@@ -1,0 +1,11 @@
+{
+  "name": "雷电导体",
+  "description": "雷击术会向附近敌人传导电弧。",
+  "icon": "endless:thunder_conductor",
+  "weight": 2,
+  "effect": {
+    "type": "chain_lightning",
+    "power": 4,
+    "radius": 6
+  }
+}

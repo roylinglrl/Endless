@@ -1,0 +1,76 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.150'
+}
+
+group = mod_group_id
+version = mod_version
+base.archivesName = mod_id
+java.toolchain.languageVersion = JavaLanguageVersion.of(25)
+
+evaluationDependsOn(':ui-display')
+def uiDisplayMod = project(':ui-display').neoForge.mods.named('ui_display')
+evaluationDependsOn(':health-display')
+def healthDisplayMod = project(':health-display').neoForge.mods.named('health_display')
+evaluationDependsOn(':combat-overhaul')
+def combatMod = project(':combat-overhaul').neoForge.mods.named('combat_overhaul')
+evaluationDependsOn(':text-effects')
+def textEffectsMod = project(':text-effects').neoForge.mods.named('text_effects')
+
+neoForge {
+    version = project.neo_version
+    mods {
+        "${mod_id}" {
+            sourceSet(sourceSets.main)
+        }
+    }
+    runs {
+        configureEach {
+            gameDirectory = file("run/${project.minecraft_version}/${name}")
+        }
+        client {
+            client()
+            loadedMods = [mods.named(mod_id).get(), uiDisplayMod.get(), healthDisplayMod.get(), combatMod.get(), textEffectsMod.get()]
+        }
+        server {
+            server()
+            loadedMods = [mods.named(mod_id).get(), healthDisplayMod.get(), combatMod.get()]
+            programArgument '--nogui'
+        }
+        gameTestServer {
+            type = 'gameTestServer'
+            systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+        }
+        data {
+            clientData()
+            loadedMods = [mods.named(mod_id).get(), textEffectsMod.get()]
+            programArguments.addAll '--mod', project.mod_id, '--all', '--output',
+                file('src/generated/resources').getAbsolutePath(), '--existing',
+                file('src/main/resources').getAbsolutePath()
+        }
+    }
+}
+
+def generateModMetadata = tasks.register('generateModMetadata', ProcessResources) {
+    def values = [
+        mod_id: mod_id, mod_name: mod_name, mod_version: mod_version,
+        mod_license: mod_license, neo_version: neo_version,
+        minecraft_version_range: minecraft_version_range
+    ]
+    inputs.properties values
+    filteringCharset = 'UTF-8'
+    expand values
+    from 'src/main/templates'
+    into layout.buildDirectory.dir('generated/sources/modMetadata')
+}
+
+sourceSets.main.resources {
+    srcDir generateModMetadata
+    srcDir 'src/generated/resources'
+    exclude '**/.cache/**'
+}
+neoForge.ideSyncTask generateModMetadata
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}

@@ -1,0 +1,9 @@
+{
+  "name": "斧手",
+  "description": "护林斧配皮革帽，单击伤害较高。",
+  "entries": [
+    {"slot": 0, "stack": {"id": "endless:forester_axe"}},
+    {"slot": 1, "stack": {"id": "minecraft:baked_potato", "count": 8}},
+    {"slot": 39, "stack": {"id": "minecraft:leather_helmet"}}
+  ]
+}

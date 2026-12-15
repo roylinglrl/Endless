@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "endless:block/gem_bench_top",
+    "side": "endless:block/gem_bench_side",
+    "bottom": "endless:block/gem_bench_bottom"
+  }
+}

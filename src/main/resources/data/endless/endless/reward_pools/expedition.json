@@ -1,0 +1,93 @@
+{
+  "items": [
+    {
+      "stack": {
+        "id": "endless:trail_sword"
+      },
+      "weight": 5,
+      "slot": "mainhand"
+    },
+    {
+      "stack": {
+        "id": "endless:forester_axe"
+      },
+      "weight": 3,
+      "slot": "mainhand"
+    },
+    {
+      "stack": {
+        "id": "endless:scout_bow"
+      },
+      "weight": 3,
+      "slot": "mainhand"
+    },
+    {
+      "stack": {
+        "id": "minecraft:iron_sword"
+      },
+      "weight": 5,
+      "slot": "mainhand",
+      "max_depth": 1
+    },
+    {
+      "stack": {
+        "id": "minecraft:chainmail_chestplate"
+      },
+      "weight": 4,
+      "slot": "chest",
+      "max_depth": 1
+    },
+    {
+      "stack": {
+        "id": "minecraft:shield"
+      },
+      "weight": 3,
+      "slot": "offhand"
+    },
+    {
+      "stack": {
+        "id": "minecraft:iron_boots"
+      },
+      "weight": 3,
+      "slot": "feet"
+    },
+    {
+      "stack": {
+        "id": "minecraft:diamond_sword"
+      },
+      "weight": 3,
+      "slot": "mainhand",
+      "min_depth": 2
+    },
+    {
+      "stack": {
+        "id": "minecraft:iron_chestplate"
+      },
+      "weight": 5,
+      "slot": "chest",
+      "min_depth": 2
+    },
+    {
+      "stack": {
+        "id": "minecraft:iron_axe"
+      },
+      "weight": 4,
+      "slot": "mainhand",
+      "min_depth": 1
+    },
+    {
+      "stack": {
+        "id": "minecraft:golden_apple",
+        "count": 1
+      },
+      "weight": 2
+    },
+    {
+      "stack": {
+        "id": "minecraft:cooked_beef",
+        "count": 4
+      },
+      "weight": 2
+    }
+  ]
+}

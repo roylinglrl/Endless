@@ -1,0 +1,8 @@
+{
+  "name": "坚韧",
+  "icon": "minecraft:iron_chestplate",
+  "attribute": "minecraft:armor_toughness",
+  "bonus_per_rank": 0.5,
+  "costs": [12],
+  "requires": { "endless:guard": 1, "endless:bladecraft": 1 }
+}

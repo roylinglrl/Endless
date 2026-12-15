@@ -1,0 +1,7 @@
+{
+  "name": "体魄",
+  "icon": "minecraft:red_dye",
+  "attribute": "minecraft:max_health",
+  "bonus_per_rank": 1.0,
+  "costs": [4, 8]
+}

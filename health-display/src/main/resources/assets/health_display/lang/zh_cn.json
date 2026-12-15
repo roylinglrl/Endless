@@ -1,0 +1,5 @@
+{
+  "health_display.configuration.target": "目标血条",
+  "health_display.configuration.maxDistance": "目标显示距离",
+  "health_display.configuration.maxDistance.tooltip": "准星下方目标显示血条的最远距离，单位为格。"
+}

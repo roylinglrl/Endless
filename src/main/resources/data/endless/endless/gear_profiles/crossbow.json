@@ -1,0 +1,5 @@
+{
+  "family": "crossbow",
+  "damage_offset": [-0.8,1.2,0.05],
+  "damage_spread": [0.5,1.9,0.05]
+}

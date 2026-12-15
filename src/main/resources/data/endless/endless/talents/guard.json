@@ -1,0 +1,8 @@
+{
+  "name": "守势",
+  "icon": "minecraft:shield",
+  "attribute": "minecraft:armor",
+  "bonus_per_rank": 0.5,
+  "costs": [6, 10],
+  "requires": { "endless:vitality": 1 }
+}

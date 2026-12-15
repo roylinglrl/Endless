@@ -1,0 +1,7 @@
+{
+  "name": "雷电导体研究",
+  "kind": "relic",
+  "target": "endless:thunder_conductor",
+  "price": 12,
+  "blueprint": false
+}

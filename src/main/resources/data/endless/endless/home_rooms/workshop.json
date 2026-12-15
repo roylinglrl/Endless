@@ -1,0 +1,10 @@
+{
+  "name": "工作间",
+  "schematic": "endless:workshop",
+  "price": 1,
+  "arrival": [
+    7,
+    12,
+    1
+  ]
+}

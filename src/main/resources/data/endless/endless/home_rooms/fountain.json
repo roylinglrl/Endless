@@ -1,0 +1,10 @@
+{
+  "name": "喷泉",
+  "schematic": "endless:fountain",
+  "price": 1,
+  "arrival": [
+    7,
+    12,
+    1
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "property": "endless:blade_in_flight",
+    "on_true": { "type": "minecraft:empty" },
+    "on_false": { "type": "minecraft:model", "model": "endless:item/returning_blade" }
+  }
+}

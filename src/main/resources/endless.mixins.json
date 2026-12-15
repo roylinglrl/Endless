@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.endless.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": ["NightLayers", "StudioTicks", "StormPunch", "StormStun", "PlayerListSave", "RolledMelee", "RolledArrow", "RolledAttributeTooltip", "DamageCooldownAccess", "CombatEquipmentWear", "ExpeditionCrafting", "MobLootSeed",
+    "NewLootSockets", "NewTradeSockets", "CrafterSockets", "GemTrident", "GemCrossbow", "GemFirework", "GivenGearSockets", "BlockTravelPrecision"],
+  "client": [
+    "AffixTooltipView",
+    "SlotGearTooltip",
+    "SlotGearDivider",
+    "CodexGuiAccess",
+    "CodexSilhouetteColor",
+    "CreativeTabCache"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}

@@ -1,0 +1,180 @@
+<Window x:Class="TalentEditor.MainWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:app="clr-namespace:TalentEditor"
+ Title="天赋树编辑器" Width="1390" Height="880" MinWidth="1030" MinHeight="665" WindowStartupLocation="CenterScreen"
+ FontFamily="Microsoft YaHei UI" FontSize="13" Foreground="#26364A" Background="#F6F8FA" UseLayoutRounding="True">
+ <Window.Resources>
+  <Style TargetType="Button">
+   <Setter Property="Background" Value="White"/><Setter Property="Foreground" Value="#22374A"/>
+   <Setter Property="BorderBrush" Value="#CBD4DE"/><Setter Property="Padding" Value="11,6"/>
+   <Setter Property="Cursor" Value="Hand"/>
+   <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="Button">
+    <Border x:Name="B" Padding="{TemplateBinding Padding}" BorderBrush="{TemplateBinding BorderBrush}" Background="{TemplateBinding Background}" BorderThickness="1" CornerRadius="5">
+     <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+    </Border>
+    <ControlTemplate.Triggers>
+     <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="B" Property="BorderBrush" Value="#09B6A0"/></Trigger>
+     <Trigger Property="IsPressed" Value="True"><Setter TargetName="B" Property="Opacity" Value=".65"/></Trigger>
+     <Trigger Property="IsEnabled" Value="False"><Setter TargetName="B" Property="Opacity" Value=".45"/></Trigger>
+    </ControlTemplate.Triggers>
+   </ControlTemplate></Setter.Value></Setter>
+  </Style>
+  <Style x:Key="Primary" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
+   <Setter Property="Background" Value="#087968"/><Setter Property="Foreground" Value="White"/>
+   <Setter Property="BorderBrush" Value="#087968"/><Setter Property="FontWeight" Value="SemiBold"/>
+  </Style>
+  <Style TargetType="TextBox">
+   <Setter Property="Padding" Value="6,5"/><Setter Property="BorderBrush" Value="#BCCAD6"/>
+   <Setter Property="VerticalContentAlignment" Value="Center"/><Setter Property="Foreground" Value="#182B40"/>
+  </Style>
+  <Style TargetType="ComboBox"><Setter Property="Padding" Value="6,5"/><Setter Property="MinHeight" Value="30"/></Style>
+  <Style TargetType="Image"><Setter Property="RenderOptions.BitmapScalingMode" Value="NearestNeighbor"/></Style>
+  <Style x:Key="Muted" TargetType="TextBlock"><Setter Property="Foreground" Value="#607386"/><Setter Property="FontSize" Value="12"/></Style>
+  <Style x:Key="Heading" TargetType="TextBlock"><Setter Property="FontSize" Value="15"/><Setter Property="FontWeight" Value="SemiBold"/></Style>
+  <Style x:Key="Choice" TargetType="ListBoxItem">
+   <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="ListBoxItem">
+    <Border x:Name="C" Background="Transparent" BorderThickness="1" BorderBrush="Transparent" CornerRadius="4">
+     <ContentPresenter/>
+    </Border>
+    <ControlTemplate.Triggers>
+     <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="C" Property="Background" Value="#E7EDF3"/></Trigger>
+     <Trigger Property="IsSelected" Value="True"><Setter TargetName="C" Property="Background" Value="#D5F5ED"/><Setter TargetName="C" Property="BorderBrush" Value="#149B83"/></Trigger>
+    </ControlTemplate.Triggers>
+   </ControlTemplate></Setter.Value></Setter>
+  </Style>
+ </Window.Resources>
+ <DockPanel Background="#F6F8FA">
+  <Border DockPanel.Dock="Top" Background="White" BorderBrush="#D9E2E9" BorderThickness="0,0,0,1" Padding="15,11">
+   <DockPanel>
+    <TextBlock Text="天赋树编辑器" VerticalAlignment="Center" FontSize="18" FontWeight="Bold"/>
+    <TextBlock Text="expedition.tsv" Foreground="#748395" VerticalAlignment="Center" Margin="12,0,24,0"/>
+    <Button x:Name="UndoBtn" Content="撤销" ToolTip="Ctrl + Z" Click="Undo" Margin="0,0,5,0"/>
+    <Button x:Name="RedoBtn" Content="重做" ToolTip="Ctrl + Y" Click="Redo"/>
+    <Button x:Name="SaveBtn" DockPanel.Dock="Right" Content="保存天赋树" ToolTip="Ctrl + S" Style="{StaticResource Primary}" Padding="21,6" Click="Save"/>
+    <TextBlock x:Name="Status" TextTrimming="CharacterEllipsis" Margin="10,0,16,0" VerticalAlignment="Center" TextAlignment="Right" Foreground="#477768"/>
+   </DockPanel>
+  </Border>
+  <Border DockPanel.Dock="Bottom" Background="#E9EFF3" Padding="15,6">
+   <DockPanel>
+    <TextBlock x:Name="Counts" Style="{StaticResource Muted}"/>
+    <TextBlock Text="左键框选   ·   Ctrl 加选   ·   右键平移   ·   滚轮缩放" Style="{StaticResource Muted}" HorizontalAlignment="Right"/>
+   </DockPanel>
+  </Border>
+  <DockPanel DockPanel.Dock="Left" Width="243">
+   <StackPanel DockPanel.Dock="Top" Margin="13,14,13,9">
+    <DockPanel Margin="0,0,0,10">
+     <Button DockPanel.Dock="Right" Content="重置" Click="Reset" Padding="7,3"/>
+     <TextBlock Text="节点筛选" Style="{StaticResource Heading}" VerticalAlignment="Center"/>
+    </DockPanel>
+    <Grid>
+     <TextBox x:Name="Query" TextChanged="FilterChanged"/>
+     <TextBlock x:Name="QueryHint" Text="名称、效果、物品或 #编号" Margin="9,0" Foreground="#8393A4" IsHitTestVisible="False" VerticalAlignment="Center"/>
+    </Grid>
+    <Grid Margin="0,8,0,10">
+     <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="84"/></Grid.ColumnDefinitions>
+     <ComboBox x:Name="BranchFilter" SelectionChanged="FilterChanged" Margin="0,0,6,0"/>
+     <ComboBox x:Name="SizeFilter" Grid.Column="1" SelectionChanged="FilterChanged"/>
+    </Grid>
+    <Button x:Name="AllMatches" Click="SelectResults"/>
+   </StackPanel>
+   <app:NodeList x:Name="Results" SelectionMode="Extended" ItemContainerStyle="{StaticResource Choice}" Margin="7,0,2,7" BorderThickness="0" Background="Transparent"
+       ScrollViewer.HorizontalScrollBarVisibility="Disabled" SelectionChanged="ListChanged" VirtualizingStackPanel.VirtualizationMode="Recycling">
+    <ListBox.ItemTemplate><DataTemplate>
+     <DockPanel Margin="6,5" ToolTip="{Binding Hint}">
+      <Image Width="24" Height="24" Source="{Binding Picture}" Margin="0,0,9,0"/>
+      <TextBlock Text="{Binding Number}" DockPanel.Dock="Right" VerticalAlignment="Center" Style="{StaticResource Muted}" Margin="5,0,0,0"/>
+      <TextBlock Text="{Binding Title}" TextTrimming="CharacterEllipsis" VerticalAlignment="Center"/>
+     </DockPanel>
+    </DataTemplate></ListBox.ItemTemplate>
+   </app:NodeList>
+  </DockPanel>
+  <DockPanel DockPanel.Dock="Right" Width="306" Margin="14,14,14,10">
+   <StackPanel DockPanel.Dock="Top">
+    <DockPanel Margin="0,0,0,10">
+     <Button x:Name="SameBtn" DockPanel.Dock="Right" Click="SameIcon" Content="选中同图标" Padding="8,4" ToolTip="在当前筛选结果中选中使用这些图标的节点"/>
+     <TextBlock x:Name="SelectionTitle" VerticalAlignment="Center" Style="{StaticResource Heading}"/>
+    </DockPanel>
+    <Border Padding="10" Background="#E7EDF2" CornerRadius="6">
+     <DockPanel>
+      <Border Background="#25384A" CornerRadius="4" Padding="5" Margin="0,0,10,0"><Image x:Name="OldIcon" Width="32" Height="32"/></Border>
+      <StackPanel VerticalAlignment="Center">
+       <TextBlock x:Name="OldName" TextTrimming="CharacterEllipsis" FontWeight="SemiBold"/>
+       <TextBlock x:Name="OldKey" Style="{StaticResource Muted}" TextTrimming="CharacterEllipsis" Margin="0,3,0,0"/>
+      </StackPanel>
+     </DockPanel>
+    </Border>
+    <UniformGrid Columns="2" Margin="0,14,0,13">
+     <Button x:Name="IconTab" Content="物品图标" Click="ShowIcons" Margin="0,0,3,0"/>
+     <Button x:Name="EditTab" Content="属性与连线" Click="ShowEdit" Margin="3,0,0,0"/>
+    </UniformGrid>
+   </StackPanel>
+   <Grid>
+    <DockPanel x:Name="Gallery">
+     <StackPanel DockPanel.Dock="Top">
+      <Grid>
+       <TextBox x:Name="IconQuery" TextChanged="IconFilterChanged"/>
+       <TextBlock x:Name="IconHint" Text="搜索物品名称或 ID" Margin="9,0" Foreground="#8393A4" IsHitTestVisible="False" VerticalAlignment="Center"/>
+      </Grid>
+      <DockPanel Margin="0,8,0,9">
+       <ComboBox Width="154" x:Name="SourceFilter" SelectionChanged="IconFilterChanged"/>
+       <TextBlock x:Name="IconCount" HorizontalAlignment="Right" VerticalAlignment="Center" Style="{StaticResource Muted}"/>
+      </DockPanel>
+     </StackPanel>
+     <StackPanel DockPanel.Dock="Bottom" Margin="0,11,0,0">
+      <DockPanel Margin="2,0,0,10">
+       <Image x:Name="NewIcon" Width="38" Height="38" Margin="0,0,10,0"/>
+       <StackPanel VerticalAlignment="Center">
+        <TextBlock x:Name="NewName" FontWeight="SemiBold"/>
+        <TextBlock x:Name="NewKey" Style="{StaticResource Muted}" TextTrimming="CharacterEllipsis"/>
+       </StackPanel>
+      </DockPanel>
+      <Button x:Name="AssignBtn" Padding="0,10" Click="Assign" Style="{StaticResource Primary}"/>
+     </StackPanel>
+     <ListBox x:Name="Choices" ScrollViewer.HorizontalScrollBarVisibility="Disabled" BorderThickness="0" Background="Transparent"
+       ItemContainerStyle="{StaticResource Choice}" SelectionChanged="IconChanged">
+      <ListBox.ItemsPanel><ItemsPanelTemplate><WrapPanel/></ItemsPanelTemplate></ListBox.ItemsPanel>
+      <ListBox.ItemTemplate><DataTemplate>
+       <Border Background="#DFE7ED" CornerRadius="3" Margin="3" Width="42" Height="42" ToolTip="{Binding Hint}">
+        <Image Source="{Binding Picture}" Width="32" Height="32"/>
+       </Border>
+      </DataTemplate></ListBox.ItemTemplate>
+     </ListBox>
+    </DockPanel>
+    <ScrollViewer x:Name="PropertiesPanel" VerticalScrollBarVisibility="Auto" Visibility="Collapsed">
+     <StackPanel Margin="0,0,6,0">
+      <StackPanel x:Name="Single">
+       <TextBlock Text="名称"/><TextBox x:Name="NameBox" Margin="0,4,0,10"/>
+       <TextBlock Text="效果"/><TextBox x:Name="EffectBox" Margin="0,4,0,10" Height="85" TextWrapping="Wrap" VerticalContentAlignment="Top" VerticalScrollBarVisibility="Auto"/>
+       <UniformGrid Columns="2" Margin="0,0,0,10">
+        <StackPanel Margin="0,0,4,0"><TextBlock Text="X"/><TextBox x:Name="XBox" Margin="0,4,0,0"/></StackPanel>
+        <StackPanel Margin="4,0,0,0"><TextBlock Text="Y"/><TextBox x:Name="YBox" Margin="0,4,0,0"/></StackPanel>
+       </UniformGrid>
+      </StackPanel>
+      <TextBlock Text="分支与尺寸"/>
+      <UniformGrid Columns="2" Margin="0,5,0,10">
+       <ComboBox x:Name="BranchBox" Margin="0,0,4,0"/>
+       <ComboBox x:Name="SizeBox" Margin="4,0,0,0"/>
+      </UniformGrid>
+      <Button x:Name="ApplyBtn" Content="应用属性" Click="Edit" Style="{StaticResource Primary}"/>
+      <Separator Margin="0,18,0,15"/>
+      <Button x:Name="LinkBtn" Content="连接两个节点" Click="Link" Margin="0,0,0,8"/>
+      <Button x:Name="AddBtn" Content="添加相邻节点" Click="Add" Margin="0,0,0,8"/>
+      <Button x:Name="DeleteBtn" Content="删除选中节点" Click="Delete" Foreground="#B73435"/>
+     </StackPanel>
+    </ScrollViewer>
+   </Grid>
+  </DockPanel>
+  <Grid>
+   <app:Map x:Name="Canvas" ToolTipService.InitialShowDelay="220"/>
+   <Border CornerRadius="8" Background="#E5223243" Padding="5" HorizontalAlignment="Center" VerticalAlignment="Bottom" Margin="0,0,0,14">
+    <StackPanel Orientation="Horizontal">
+     <Button Content="−" Click="ZoomOut"/>
+     <TextBlock x:Name="ScaleText" Foreground="White" Width="56" TextAlignment="Center" VerticalAlignment="Center"/>
+     <Button Content="＋" Click="ZoomIn"/>
+     <Button Content="全图" Click="Fit" Margin="7,0,4,0"/>
+     <Button Content="中心" Click="Center"/>
+     <Button x:Name="FrameBtn" Content="定位选中" Click="Frame" Margin="4,0,0,0"/>
+    </StackPanel>
+   </Border>
+  </Grid>
+ </DockPanel>
+</Window>

@@ -1,0 +1,7 @@
+{
+  "chest_chance": { "success": 1, "total": 12 },
+  "blueprint_chance": { "success": 1, "total": 1 },
+  "keepsake_id": "endless:archive_fragment",
+  "name": "档案馆残片",
+  "item": "endless:archive_fragment"
+}

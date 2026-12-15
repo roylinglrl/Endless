@@ -1,0 +1,188 @@
+{
+  "textures": {
+    "particle": "endless:item/runic_staff",
+    "material": "endless:item/held_materials"
+  },
+  "display": {
+    "firstperson_righthand": {
+      "rotation": [-12, 5, 10],
+      "translation": [-0.9, 0.6, -1],
+      "scale": [0.78, 0.78, 0.78]
+    },
+    "firstperson_lefthand": {
+      "rotation": [-12, 5, 10],
+      "translation": [-0.9, 0.6, -1],
+      "scale": [0.78, 0.78, 0.78]
+    },
+    "thirdperson_righthand": {
+      "rotation": [76, 0, 0],
+      "translation": [0, 0, 0],
+      "scale": [0.94, 0.94, 0.94]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [76, 0, 0],
+      "translation": [0, 0, 0],
+      "scale": [0.94, 0.94, 0.94]
+    }
+  },
+  "elements": [
+    {
+      "name": "shaft",
+      "from": [7.2, -7, 7.2],
+      "to": [8.8, 19, 8.8],
+      "faces": {
+        "north": { "uv": [0, 0, 4, 4], "texture": "#material" },
+        "south": { "uv": [0, 0, 4, 4], "texture": "#material" },
+        "east": { "uv": [0, 0, 4, 4], "texture": "#material" },
+        "west": { "uv": [0, 0, 4, 4], "texture": "#material" },
+        "up": { "uv": [0, 0, 4, 4], "texture": "#material" },
+        "down": { "uv": [0, 0, 4, 4], "texture": "#material" }
+      }
+    },
+    {
+      "name": "heel",
+      "from": [7.05, -7.5, 7.05],
+      "to": [8.95, -6.45, 8.95],
+      "faces": {
+        "north": { "uv": [4, 4, 8, 8], "texture": "#material" },
+        "south": { "uv": [4, 4, 8, 8], "texture": "#material" },
+        "east": { "uv": [4, 4, 8, 8], "texture": "#material" },
+        "west": { "uv": [4, 4, 8, 8], "texture": "#material" },
+        "up": { "uv": [4, 4, 8, 8], "texture": "#material" },
+        "down": { "uv": [4, 4, 8, 8], "texture": "#material" }
+      }
+    },
+    {
+      "name": "wrapped grip",
+      "from": [7.04, 5.2, 7.04],
+      "to": [8.96, 10.35, 8.96],
+      "faces": {
+        "north": { "uv": [0, 4, 4, 8], "texture": "#material" },
+        "south": { "uv": [0, 4, 4, 8], "texture": "#material" },
+        "east": { "uv": [0, 4, 4, 8], "texture": "#material" },
+        "west": { "uv": [0, 4, 4, 8], "texture": "#material" },
+        "up": { "uv": [0, 4, 4, 8], "texture": "#material" },
+        "down": { "uv": [0, 4, 4, 8], "texture": "#material" }
+      }
+    },
+    {
+      "name": "grip band",
+      "from": [7, 9.9, 7],
+      "to": [9, 10.5, 9],
+      "faces": {
+        "north": { "uv": [4, 8, 8, 12], "texture": "#material" },
+        "south": { "uv": [4, 8, 8, 12], "texture": "#material" },
+        "east": { "uv": [4, 8, 8, 12], "texture": "#material" },
+        "west": { "uv": [4, 8, 8, 12], "texture": "#material" },
+        "up": { "uv": [4, 8, 8, 12], "texture": "#material" },
+        "down": { "uv": [4, 8, 8, 12], "texture": "#material" }
+      }
+    },
+    {
+      "name": "collar",
+      "from": [6.55, 16.55, 6.55],
+      "to": [9.45, 18.4, 9.45],
+      "faces": {
+        "north": { "uv": [4, 0, 8, 4], "texture": "#material" },
+        "south": { "uv": [4, 0, 8, 4], "texture": "#material" },
+        "east": { "uv": [4, 0, 8, 4], "texture": "#material" },
+        "west": { "uv": [4, 0, 8, 4], "texture": "#material" },
+        "up": { "uv": [4, 0, 8, 4], "texture": "#material" },
+        "down": { "uv": [4, 0, 8, 4], "texture": "#material" }
+      }
+    },
+    {
+      "name": "left branch",
+      "from": [5.8, 17.1, 7.1],
+      "to": [7.4, 22.7, 8.9],
+      "rotation": {
+        "axis": "z",
+        "origin": [6.7, 17.4, 8],
+        "angle": 22.5
+      },
+      "faces": {
+        "north": { "uv": [0, 0, 4, 4], "texture": "#material" },
+        "south": { "uv": [0, 0, 4, 4], "texture": "#material" },
+        "east": { "uv": [0, 0, 4, 4], "texture": "#material" },
+        "west": { "uv": [0, 0, 4, 4], "texture": "#material" },
+        "up": { "uv": [0, 0, 4, 4], "texture": "#material" },
+        "down": { "uv": [0, 0, 4, 4], "texture": "#material" }
+      }
+    },
+    {
+      "name": "right branch",
+      "from": [8.6, 17.1, 7.1],
+      "to": [10.2, 22.7, 8.9],
+      "rotation": {
+        "axis": "z",
+        "origin": [9.3, 17.4, 8],
+        "angle": -22.5
+      },
+      "faces": {
+        "north": { "uv": [0, 0, 4, 4], "texture": "#material" },
+        "south": { "uv": [0, 0, 4, 4], "texture": "#material" },
+        "east": { "uv": [0, 0, 4, 4], "texture": "#material" },
+        "west": { "uv": [0, 0, 4, 4], "texture": "#material" },
+        "up": { "uv": [0, 0, 4, 4], "texture": "#material" },
+        "down": { "uv": [0, 0, 4, 4], "texture": "#material" }
+      }
+    },
+    {
+      "name": "prong left",
+      "from": [4.35, 21.85, 7.05],
+      "to": [5.9, 24.1, 8.95],
+      "faces": {
+        "north": { "uv": [4, 4, 8, 8], "texture": "#material" },
+        "south": { "uv": [4, 4, 8, 8], "texture": "#material" },
+        "east": { "uv": [4, 4, 8, 8], "texture": "#material" },
+        "west": { "uv": [4, 4, 8, 8], "texture": "#material" },
+        "up": { "uv": [4, 4, 8, 8], "texture": "#material" },
+        "down": { "uv": [4, 4, 8, 8], "texture": "#material" }
+      }
+    },
+    {
+      "name": "prong right",
+      "from": [10.1, 21.85, 7.05],
+      "to": [11.65, 24.1, 8.95],
+      "faces": {
+        "north": { "uv": [4, 4, 8, 8], "texture": "#material" },
+        "south": { "uv": [4, 4, 8, 8], "texture": "#material" },
+        "east": { "uv": [4, 4, 8, 8], "texture": "#material" },
+        "west": { "uv": [4, 4, 8, 8], "texture": "#material" },
+        "up": { "uv": [4, 4, 8, 8], "texture": "#material" },
+        "down": { "uv": [4, 4, 8, 8], "texture": "#material" }
+      }
+    },
+    {
+      "name": "focus crystal",
+      "from": [6.25, 19.1, 6.5],
+      "to": [9.75, 22.6, 9.5],
+      "rotation": {
+        "axis": "z",
+        "origin": [8, 20.85, 8],
+        "angle": 45
+      },
+      "faces": {
+        "north": { "uv": [8, 4, 12, 8], "texture": "#material" },
+        "south": { "uv": [8, 4, 12, 8], "texture": "#material" },
+        "east": { "uv": [8, 4, 12, 8], "texture": "#material" },
+        "west": { "uv": [8, 4, 12, 8], "texture": "#material" },
+        "up": { "uv": [8, 4, 12, 8], "texture": "#material" },
+        "down": { "uv": [8, 4, 12, 8], "texture": "#material" }
+      }
+    },
+    {
+      "name": "crystal tip",
+      "from": [7.45, 23, 7.5],
+      "to": [8.55, 24.1, 8.5],
+      "faces": {
+        "north": { "uv": [8, 4, 12, 8], "texture": "#material" },
+        "south": { "uv": [8, 4, 12, 8], "texture": "#material" },
+        "east": { "uv": [8, 4, 12, 8], "texture": "#material" },
+        "west": { "uv": [8, 4, 12, 8], "texture": "#material" },
+        "up": { "uv": [8, 4, 12, 8], "texture": "#material" },
+        "down": { "uv": [8, 4, 12, 8], "texture": "#material" }
+      }
+    }
+  ]
+}

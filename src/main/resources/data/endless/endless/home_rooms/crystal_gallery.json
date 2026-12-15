@@ -1,0 +1,10 @@
+{
+  "name": "晶簇回廊",
+  "schematic": "endless:crystal_gallery",
+  "price": 1,
+  "arrival": [
+    7,
+    12,
+    1
+  ]
+}

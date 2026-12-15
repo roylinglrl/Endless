@@ -1,0 +1,124 @@
+{
+  "biomes": {
+    "meadow": {
+      "trees": {"density":1.0,"spacing":6,"rotate":true,"mirror":true,"entries":[
+        {"file":"meadow/tree_01","weight":2},
+        {"file":"meadow/tree_02","weight":3},
+        {"file":"meadow/tree_03","weight":4},
+        {"file":"meadow/tree_04","weight":3},
+        {"file":"meadow/tree_05","weight":2}
+      ]},
+      "props": {"density":0.023,"spacing":3,"rotate":true,"mirror":true,"entries":[
+        {"file":"meadow/bush","weight":6},
+        {"file":"meadow/rock","weight":3},
+        {"file":"meadow/log","weight":1}
+      ]}
+    },
+    "birch": {
+      "trees": {"density":1.0,"spacing":4,"rotate":true,"mirror":true,"entries":[
+        {"file":"birch/tree_01","weight":2},
+        {"file":"birch/tree_02","weight":3},
+        {"file":"birch/tree_03","weight":4},
+        {"file":"birch/tree_04","weight":3},
+        {"file":"birch/tree_05","weight":2}
+      ]},
+      "props": {"density":0.023,"spacing":3,"rotate":true,"mirror":true,"entries":[
+        {"file":"birch/bush","weight":6},
+        {"file":"birch/rock","weight":3},
+        {"file":"birch/log","weight":1}
+      ]}
+    },
+    "pine": {
+      "trees": {"density":1.0,"spacing":6,"rotate":true,"mirror":true,"entries":[
+        {"file":"pine/tree_01","weight":2},
+        {"file":"pine/tree_02","weight":3},
+        {"file":"pine/tree_03","weight":4},
+        {"file":"pine/tree_04","weight":3},
+        {"file":"pine/tree_05","weight":2}
+      ]},
+      "props": {"density":0.023,"spacing":3,"rotate":true,"mirror":true,"entries":[
+        {"file":"pine/bush","weight":6},
+        {"file":"pine/rock","weight":3},
+        {"file":"pine/log","weight":1}
+      ]}
+    },
+    "mushroom": {
+      "trees": {"density":1.0,"spacing":5,"rotate":true,"mirror":true,"entries":[
+        {"file":"mushroom/tree_01","weight":2},
+        {"file":"mushroom/tree_02","weight":3},
+        {"file":"mushroom/tree_03","weight":4},
+        {"file":"mushroom/tree_04","weight":3},
+        {"file":"mushroom/tree_05","weight":2}
+      ]},
+      "props": {"density":0.023,"spacing":3,"rotate":true,"mirror":true,"entries":[
+        {"file":"mushroom/bush","weight":6},
+        {"file":"mushroom/rock","weight":3},
+        {"file":"mushroom/log","weight":1}
+      ]}
+    },
+    "marsh": {
+      "trees": {"density":1.0,"spacing":6,"rotate":true,"mirror":true,"entries":[
+        {"file":"marsh/tree_01","weight":2},
+        {"file":"marsh/tree_02","weight":3},
+        {"file":"marsh/tree_03","weight":4},
+        {"file":"marsh/tree_04","weight":3},
+        {"file":"marsh/tree_05","weight":2}
+      ]},
+      "props": {"density":0.023,"spacing":3,"rotate":true,"mirror":true,"entries":[
+        {"file":"marsh/bush","weight":6},
+        {"file":"marsh/rock","weight":3},
+        {"file":"marsh/log","weight":1}
+      ]}
+    },
+    "ridge": {
+      "trees": {"density":1.0,"spacing":6,"rotate":true,"mirror":true,"entries":[
+        {"file":"ridge/tree_01","weight":2},
+        {"file":"ridge/tree_02","weight":3},
+        {"file":"ridge/tree_03","weight":4},
+        {"file":"ridge/tree_04","weight":3},
+        {"file":"ridge/tree_05","weight":2}
+      ]},
+      "props": {"density":0.023,"spacing":3,"rotate":true,"mirror":true,"entries":[
+        {"file":"ridge/bush","weight":6},
+        {"file":"ridge/rock","weight":3},
+        {"file":"ridge/log","weight":1}
+      ]}
+    }
+  },
+  "sites": {
+    "cabin": [{"file":"sites/cabin","weight":1,"anchor":[8,4,8]}],
+    "storehouse": [{"file":"sites/storehouse","weight":1,"anchor":[8,4,8]}],
+    "ruin": [{"file":"sites/ruin","weight":1,"anchor":[8,4,8]}, {"file":"sites/ruin_2","weight":1,"anchor":[8,4,8]}],
+    "rest": [{"file":"sites/rest","weight":1,"anchor":[8,4,8]}],
+    "trader": [{"file":"sites/trader","weight":1,"anchor":[8,4,8]}],
+    "spring": [{"file":"sites/spring","weight":1,"anchor":[8,4,8]}],
+    "fruit": [{"file":"sites/fruit","weight":1,"anchor":[8,4,8]}],
+    "beach": [{"file":"sites/beach","weight":1,"anchor":[8,4,8]}],
+    "hollow": [{"file":"sites/hollow","weight":1,"anchor":[8,4,8]}],
+    "caps": [{"file":"sites/caps","weight":1,"anchor":[8,4,8]}],
+    "banyan": [{"file":"sites/banyan","weight":1,"anchor":[8,4,8]}],
+    "walk": [{"file":"sites/walk","weight":1,"anchor":[8,4,8]}],
+    "bounce": [{"file":"sites/bounce","weight":1,"anchor":[8,4,8]}],
+    "falls": [{"file":"sites/falls","weight":1,"anchor":[8,4,8]}],
+    "wind": [{"file":"sites/wind","weight":1,"anchor":[8,4,8]}],
+    "tunnel": [{"file":"sites/tunnel","weight":1,"anchor":[8,4,8]}],
+    "nest": [{"file":"sites/nest","weight":1,"anchor":[8,4,8]}],
+    "well": [{"file":"sites/well","weight":1,"anchor":[8,4,8]}],
+    "split": [{"file":"sites/split","weight":1,"anchor":[8,4,8]}],
+    "cellar": [{"file":"sites/cellar","weight":1,"anchor":[8,4,8]}],
+    "wreck": [{"file":"sites/wreck","weight":1,"anchor":[8,4,8]}],
+    "post": [{"file":"sites/post","weight":1,"anchor":[8,4,8]}],
+    "mill": [{"file":"sites/mill","weight":1,"anchor":[8,4,8]}],
+    "apiary": [{"file":"sites/apiary","weight":1,"anchor":[8,4,8]}],
+    "resin": [{"file":"sites/resin","weight":1,"anchor":[8,4,8]}],
+    "kilns": [{"file":"sites/kilns","weight":1,"anchor":[8,4,8]}],
+    "fish": [{"file":"sites/fish","weight":1,"anchor":[8,4,8]}],
+    "lookout": [{"file":"sites/lookout","weight":1,"anchor":[8,4,8]}],
+    "glasshouse": [{"file":"sites/glasshouse","weight":1,"anchor":[8,4,8]}],
+    "rain": [{"file":"sites/rain","weight":1,"anchor":[8,4,8]}],
+    "smith": [{"file":"sites/smith","weight":1,"anchor":[8,4,8]}],
+    "treehouse": [{"file":"sites/treehouse","weight":1,"anchor":[8,4,8]}],
+    "flower": [{"file":"sites/flower","weight":1,"anchor":[8,4,8]}],
+    "bell": [{"file":"sites/bell","weight":1,"anchor":[8,4,8]}]
+  }
+}

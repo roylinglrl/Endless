@@ -1,0 +1,19 @@
+{
+  "criteria": {
+    "found_material": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:redstone"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "endless:field_tonic"
+    ]
+  }
+}

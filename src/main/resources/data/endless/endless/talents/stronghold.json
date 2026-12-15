@@ -1,0 +1,19 @@
+{
+  "name": "壁垒",
+  "icon": "minecraft:shield",
+  "attribute": "minecraft:armor_toughness",
+  "bonus_per_rank": 0.1,
+  "costs": [
+    4,
+    6,
+    8,
+    10,
+    14,
+    18,
+    22,
+    28
+  ],
+  "requires": {
+    "endless:fortitude": 1
+  }
+}

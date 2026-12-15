@@ -1,0 +1,8 @@
+{
+  "entries": [
+    { "entity": "minecraft:vindicator", "count": 1, "profile": "boss", "alternatives": ["minecraft:wither_skeleton", "minecraft:evoker"] },
+    { "entity": "minecraft:husk", "count": 1, "per_extra_player": 2, "per_stage": 0.5 },
+    { "entity": "minecraft:skeleton", "count": 1, "min_difficulty": 6 },
+    { "entity": "minecraft:spider", "count": 1, "min_difficulty": 16 }
+  ]
+}

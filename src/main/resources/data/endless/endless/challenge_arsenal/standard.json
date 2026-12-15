@@ -1,0 +1,25 @@
+{
+  "weapons": [
+    "endless:trail_sword",
+    "endless:dagger",
+    "endless:greatsword",
+    "endless:forester_axe",
+    "minecraft:mace",
+    "endless:warhammer",
+    "endless:spear",
+    "endless:scout_bow",
+    "minecraft:crossbow",
+    "endless:hand_cannon",
+    "endless:runic_staff",
+    "endless:returning_blade"
+  ],
+  "armor": [
+    "minecraft:leather_chestplate",
+    "minecraft:chainmail_chestplate",
+    "minecraft:iron_chestplate"
+  ],
+  "offhand": [
+    "minecraft:shield"
+  ],
+  "cooperative_offhand": []
+}

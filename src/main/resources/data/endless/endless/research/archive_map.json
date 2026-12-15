@@ -1,0 +1,7 @@
+{
+  "name": "失落档案馆地图",
+  "kind": "event",
+  "target": "endless:lost_archive",
+  "price": 9,
+  "blueprint": false
+}

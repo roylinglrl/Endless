@@ -1,0 +1,8 @@
+{
+  "stack": {
+    "id": "minecraft:potion",
+    "components": { "minecraft:potion_contents": { "potion": "minecraft:healing" } }
+  },
+  "price": 3,
+  "weight": 5
+}

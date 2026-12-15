@@ -1,0 +1,17 @@
+{
+  "name": "估价",
+  "icon": "minecraft:emerald",
+  "attribute": "minecraft:luck",
+  "bonus_per_rank": 0.009,
+  "costs": [
+    4,
+    6,
+    8,
+    10,
+    14,
+    18,
+    22,
+    28
+  ],
+  "effect": "conversion"
+}

@@ -1,0 +1,10 @@
+Noto Sans SC UI is a static instance of Noto Sans SC 2.004.
+Copyright 2014–2021 Adobe, with Reserved Font Name "Source".
+
+The UI uses weight 450 from NotoSansSC-VariableFont_wght.ttf and preserves
+the source font's character coverage. The source file's SHA-256 is
+6cbd3ac22ef454e4e9bcfb67369ea94297002a218e9abebc90852534afee096a.
+The SIL Open Font License 1.1 is included in noto-sans-sc-ofl.txt.
+
+Upstream: https://github.com/notofonts/noto-cjk
+License: https://github.com/google/fonts/blob/main/ofl/notosanssc/OFL.txt

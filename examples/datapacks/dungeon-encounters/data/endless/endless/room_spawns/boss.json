@@ -1,0 +1,6 @@
+{
+  "entries": [
+    { "entity": "minecraft:vindicator", "count": 1, "profile": "boss" },
+    { "entity": "minecraft:pillager", "count": 2 }
+  ]
+}

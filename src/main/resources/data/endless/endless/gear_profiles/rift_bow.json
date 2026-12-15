@@ -1,0 +1,16 @@
+{
+  "family": "bow",
+  "items": [
+    "endless:rift_bow"
+  ],
+  "damage_offset": [
+    0,
+    0,
+    1
+  ],
+  "damage_spread": [
+    4,
+    4,
+    1
+  ]
+}

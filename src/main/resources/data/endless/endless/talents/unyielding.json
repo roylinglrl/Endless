@@ -1,0 +1,19 @@
+{
+  "name": "不动如山",
+  "icon": "minecraft:anvil",
+  "attribute": "minecraft:knockback_resistance",
+  "bonus_per_rank": 0.012,
+  "costs": [
+    4,
+    6,
+    8,
+    10,
+    14,
+    18,
+    22,
+    28
+  ],
+  "requires": {
+    "endless:reinforcement": 1
+  }
+}

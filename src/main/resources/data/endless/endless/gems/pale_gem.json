@@ -1,0 +1,5 @@
+{
+  "drop_weight": 1,
+  "weapon": { "stat": "attack_damage", "amount_by_tier": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50] },
+  "armor": { "stat": "attack_damage", "amount_by_tier": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50] }
+}

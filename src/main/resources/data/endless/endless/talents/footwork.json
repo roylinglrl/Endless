@@ -1,0 +1,19 @@
+{
+  "name": "步法",
+  "icon": "minecraft:leather_boots",
+  "attribute": "minecraft:movement_speed",
+  "bonus_per_rank": 0.0008,
+  "costs": [
+    4,
+    6,
+    8,
+    10,
+    14,
+    18,
+    22,
+    28
+  ],
+  "requires": {
+    "endless:vitality": 1
+  }
+}

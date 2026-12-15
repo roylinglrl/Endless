@@ -1,0 +1,19 @@
+{
+  "name": "游击",
+  "icon": "minecraft:feather",
+  "attribute": "minecraft:attack_speed",
+  "bonus_per_rank": 0.018,
+  "costs": [
+    4,
+    6,
+    8,
+    10,
+    14,
+    18,
+    22,
+    28
+  ],
+  "requires": {
+    "endless:footwork": 1
+  }
+}

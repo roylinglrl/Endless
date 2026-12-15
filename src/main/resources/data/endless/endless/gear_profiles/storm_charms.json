@@ -1,0 +1,9 @@
+{
+  "family": "shield",
+  "slot": "offhand",
+  "items": [
+    "endless:spark_heart",
+    "endless:current_shield",
+    "endless:phase_converter"
+  ]
+}
