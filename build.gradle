@@ -8,6 +8,14 @@ version = mod_version
 base.archivesName = mod_id
 java.toolchain.languageVersion = JavaLanguageVersion.of(25)
 
+allprojects {
+    tasks.withType(Jar).configureEach {
+        from(rootProject.file('LICENSE'), rootProject.file('TEMPLATE_LICENSE.txt')) {
+            into 'META-INF'
+        }
+    }
+}
+
 evaluationDependsOn(':ui-display')
 def uiDisplayMod = project(':ui-display').neoForge.mods.named('ui_display')
 evaluationDependsOn(':health-display')
