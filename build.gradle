@@ -10,7 +10,7 @@ java.toolchain.languageVersion = JavaLanguageVersion.of(25)
 
 allprojects {
     tasks.withType(Jar).configureEach {
-        from(rootProject.file('LICENSE'), rootProject.file('TEMPLATE_LICENSE.txt')) {
+        from([rootProject.file('LICENSE'), rootProject.file('TEMPLATE_LICENSE.txt')]) {
             into 'META-INF'
         }
     }
